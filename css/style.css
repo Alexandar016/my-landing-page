@@ -121,6 +121,25 @@ section {
   color: var(--green);
 }
 
+.header .flex .navbar a.nav-cta {
+  background-color: var(--green);
+  color: var(--black);
+  font-weight: 400;
+  padding: 0.6rem 1.8rem;
+  border-radius: 5rem;
+}
+
+.header .flex .navbar a.nav-cta:hover {
+  background-color: var(--white);
+  color: var(--black);
+}
+
+@media (max-width: 1024px) {
+  .header .flex .navbar a.nav-cta {
+    width: fit-content;
+  }
+}
+
 #menu-btn {
   cursor: pointer;
   color: var(--white);
