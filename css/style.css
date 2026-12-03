@@ -446,7 +446,7 @@ section {
   margin-left: 0.5rem;
   cursor: pointer;
 }
-.contact .row form .radio #female {
+.contact .row form .radio #online {
   margin-left: 2rem;
 }
 .contact .row form .radio input {
@@ -460,10 +460,10 @@ section {
   background-color: var(--green);
   border-radius: 5rem;
 }
-.contact .row form .radio #male:checked ~ label[for="male"] {
+.contact .row form .radio #privatno:checked ~ label[for="privatno"] {
   color: var(--green);
 }
-.contact .row form .radio #female:checked ~ label[for="female"] {
+.contact .row form .radio #online:checked ~ label[for="online"] {
   color: var(--green);
 }
 
