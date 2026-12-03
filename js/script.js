@@ -132,3 +132,12 @@ document.addEventListener("DOMContentLoaded", function () {
     if (location.hash) scrollToHash(location.hash, false);
   });
 })();
+
+// Radio options use <span> instead of <label>, so that Netlify's notification
+// email shows the field name ("Tip časa") rather than the first option's text.
+// This keeps the text clickable like a label would be.
+document.querySelectorAll(".radio .radio-text").forEach(function (text) {
+  text.addEventListener("click", function () {
+    text.previousElementSibling.click();
+  });
+});

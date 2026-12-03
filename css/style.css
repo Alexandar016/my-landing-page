@@ -440,7 +440,7 @@ section {
   margin-top: 2rem;
   margin-bottom: 1rem;
 }
-.contact .row form .radio label {
+.contact .row form .radio .radio-text {
   font-size: 1.6rem;
   color: var(--light-white);
   margin-left: 0.5rem;
@@ -460,10 +460,7 @@ section {
   background-color: var(--green);
   border-radius: 5rem;
 }
-.contact .row form .radio #privatno:checked ~ label[for="privatno"] {
-  color: var(--green);
-}
-.contact .row form .radio #online:checked ~ label[for="online"] {
+.contact .row form .radio input:checked + .radio-text {
   color: var(--green);
 }
 
